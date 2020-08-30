@@ -9,8 +9,8 @@ Stand: Release 521 (24.01.2020)  \\
 Please select language / Bitte Sprache wählen:
 ----
 {{english.png}}
-[[ https://github.com/AirTome/airtome.github.io/wiki/english | English]]
+[[https://github.com/AirTome/airtome.github.io/wiki/english|English]]
 ----
 {{german.png}}
-[[ https://github.com/AirTome/airtome.github.io/wiki/german | Deutsch]]
+[[https://github.com/AirTome/airtome.github.io/wiki/german|Deutsch]]
 ----
