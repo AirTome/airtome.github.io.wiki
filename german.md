@@ -50,7 +50,7 @@ AirTome ist Freeware und steht kostenlos zur Verfügung. Wem AirTome gefällt un
 AirTome darf nur auf dieser [Webseite](https://airtome.github.io) zum Download angeboten werden. Bitte gegebenenfalls einen Link setzen. Eine Verbreitung gegen Entgelt ist untersagt. Ich übernehme keine Haftung für Schäden, die durch die Benutzung von AirTome entstehen.
 
 ## Danksagung 
-Vielen Dank an Uli Straßer für die freundliche Bereitstellung seiner IGC-Dateien und Photos für das Beispiel `Flugbuch flightbook example.fb.zip`.
+Vielen Dank an Uli Straßer für die freundliche Bereitstellung seiner IGC-Dateien und Photos für das Beispiel Flugbuch `flightbook example.fb.zip`.
 
 Vielen Dank an den DHV für die Erlaubnis die Geländedatenbank in AirTome einzubinden.
 
