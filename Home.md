@@ -6,9 +6,9 @@ https://airtome.github.io
 Stand: Release 521 (24.01.2020)  
   
 ----
-{{english.png}}  
+![](https://airtome.github.io/english.png)
 [English](https://github.com/AirTome/airtome.github.io/wiki/english)  
 ----  
-{{german.png}}  
+![](https://airtome.github.io/german.png) 
 [Deutsch](https://github.com/AirTome/airtome.github.io/wiki/german)  
 ----
