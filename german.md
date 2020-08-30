@@ -1,5 +1,5 @@
 # Kurzanleitung
-----
+
 AirTome ist ein elektronisches Flugbuch für Gleitschirm- und Hängegleiterpiloten. Da ich unter den bereits existierenden Lösungen nicht das finden konnte, was ich suchte, habe ich kurzerhand mein eigenes Flugbuch geschrieben. Vielleicht findet jemand „meine“ Flugbuchlösung ebenfalls interessant. AirTome stelle ich kostenlos zur Verfügung.
 
 ## Features 
