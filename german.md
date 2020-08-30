@@ -29,10 +29,10 @@ AirTome ist ein elektronisches Flugbuch für Gleitschirm- und Hängegleiterpilot
 * Luftraum Export
 * IGC Upload für DHV-XC, XContest, XCAustralia, XCCup und Paraglidingforum
 
-== Screenshots ==
+## Screenshots 
 Bilder finden sich [hier](https://github.com/AirTome/airtome.github.io/wiki/screenshots)
 
-== Anleitung bzw. FAQ ==
+## Anleitung bzw. FAQ 
 Für AirTome gibt es (noch) keine echte Anleitung. Wichtige Informationen, die nicht selbsterklärend sind, finden sich in der [FAQ](https://github.com/AirTome/airtome.github.io/wiki/FAQ_german).
 
 ## Fehler und Verbesserungsvorschläge
@@ -49,7 +49,7 @@ AirTome ist Freeware und steht kostenlos zur Verfügung. Wem AirTome gefällt un
 
 AirTome darf nur auf dieser [Webseite](https://airtome.github.io) zum Download angeboten werden. Bitte gegebenenfalls einen Link setzen. Eine Verbreitung gegen Entgelt ist untersagt. Ich übernehme keine Haftung für Schäden, die durch die Benutzung von AirTome entstehen.
 
-== Danksagung ==
+## Danksagung 
 Vielen Dank an Uli Straßer für die freundliche Bereitstellung seiner IGC-Dateien und Photos für das Beispiel Flugbuch ''„flightbook example.fb.zip“.''
 
 Vielen Dank an den DHV für die Erlaubnis die Geländedatenbank in AirTome einzubinden.
