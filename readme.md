@@ -4,7 +4,7 @@ AirTome is a multiplatform flightbook for paraglider and hanglider. AirTome is d
 
 ## Features
 * portability
-* multiplatform (Java Runtime 6 or higher)
+* multiplatform (Java Runtime 11 or higher)
 * multilingual (at the moment: english, german, spanish and dutch)
 * one file contains all data → easy backup
 * no proprietary fileformat, all data can be read without AirTome
