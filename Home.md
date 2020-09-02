@@ -2,7 +2,7 @@
 Copyright 2010-2020 by Lars Seifert  
 AirTomeMail(at)googlemail.com  
 https://airtome.github.io  
-Stand: Release 521 (24.01.2020)  
+Stand: Release 533 (02.09.2020)  
 
 ***
 
