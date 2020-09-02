@@ -46,7 +46,7 @@ AirTome can be downloaded [here](https://github.com/AirTome/airtome.github.io/re
 AirTome is Freeware and is distributed for free. If you like AirTome, you can support the development with a [Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=J999BR66JGTE4). Every supporter will be mentioned in a future release. The distribution is only allowed on this [website](https://airtome.github.io). Please use a link. I do not assume any liability for any damage or data loss.
 
 ## Acknowledgement 
-Thank you to Uli Straßer for the provision of the example flightbook ''„flightbook example.fb.zip“'' and to the DHV for the permission to include the flightarea database in AirTome. \\
+Thank you to Uli Straßer for the provision of the example flightbook ''„flightbook example.fb.zip“'' and to the DHV for the permission to include the flightarea database in AirTome.
 
 Spanish translation by Wolfgang Gilits.
 
@@ -71,7 +71,8 @@ Airtome wouldn't be possible without the following libraries:
 **DirChooser** / Copyright © Rana Bhattacharyya / Licensed under the Apache License, Version 2.0  
 **HTTP Components** / Copyright © The Apache Software Foundation / Licensed under the Apache License, Version 2.0  
 **GSon** / Copyright © Google Inc. / Licensed under the Apache License, Version 2.0  
-**Jasypt** / Copyright © Daniel Fernández / Licensed under the Apache License, Version 2.0  
+**Jasypt** / Copyright © Daniel Fernández / Licensed under the Apache License, Version 2.0 
+**Batik** /  Copyright The Apache Software Foundation / Licensed under the Apache License, Version 2.0  
 
 
 New BSD License can be obtained [here](http://www.opensource.org/licenses/bsd-license.php)  
