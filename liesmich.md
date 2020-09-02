@@ -39,8 +39,8 @@ Für AirTome gibt es (noch) keine echte Anleitung. Wichtige Informationen, die n
 Fehler, Verbesserungsvorschläge und Wünsche bitte über den [IssueTracker](https://github.com/AirTome/airtome.github.io/issues) oder per Mail melden.
 
 ## Download 
-AirTome benötigt Java Runtime Version 11 oder höher. Erhältlich [(hier)](https://adoptopenjdk.net/index.html?variant=openjdk11&jvmVariant=hotspot) oder 
-[(hier)](https://www.azul.com/downloads/zulu-community/?version=java-11-lts)).  
+AirTome benötigt Java Runtime Version 11 oder höher. Erhältlich [hier](https://adoptopenjdk.net/index.html?variant=openjdk11&jvmVariant=hotspot) oder 
+[hier](https://www.azul.com/downloads/zulu-community/?version=java-11-lts).  
 
 AirTome kann auch über die Kommandozeile gestartet werden: java -jar airtome.jar
 
