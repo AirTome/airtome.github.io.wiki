@@ -39,8 +39,8 @@ AirTome does not (yet) have a manual but there is a [FAQ](https://github.com/Air
 Please use the [IssueTracker](https://github.com/AirTome/airtome.github.io/issues) or write an email to report errors, suggestions and wishes.
 
 ## Download 
-AirTome needs Java Runtime Version 11 or higher [(available here)](https://adoptopenjdk.net/index.html?variant=openjdk11&jvmVariant=hotspot).  
-AirTome can be downloaded [here]().
+AirTome needs Java Runtime Version 11 or higher ([available here](https://adoptopenjdk.net/index.html?variant=openjdk11&jvmVariant=hotspot) or [here](https://www.azul.com/downloads/zulu-community/?version=java-11-lts)).  
+AirTome can be downloaded [here](https://github.com/AirTome/airtome.github.io/releases).
 
 ## License and Donations 
 AirTome is Freeware and is distributed for free. If you like AirTome, you can support the development with a [Donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=J999BR66JGTE4). Every supporter will be mentioned in a future release. The distribution is only allowed on this [website](https://airtome.github.io). Please use a link. I do not assume any liability for any damage or data loss.
