@@ -1,4 +1,17 @@
 # Changelog
+29.09.2020 AirTome R537
+* Bugfix concerning editing multiple waypoints
+* Bugfix PDF Export not working
+
+02.09.2020 AirTome R533
+* Switch to Airtome.github.io
+* New Tag: Ski
+* Flights without IGC: Correct Editor display
+* Switch to skalable SVG Icons - sharper rendering with high resolution displays
+* Enlarge icons size from 16 to 20 Pixels
+* If flight area is completed, the combo box of start- and landing site is filled with 
+   the fitting entrys from the waypoint database
+
 24.01.2020 AirTome R521
 * Switch from Java 8 to Java 11
 * Added Java Runtime to Windows/MacOS/Linux installer
