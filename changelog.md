@@ -1,4 +1,9 @@
 # Changelog
+17.02.2021 AirTome R543
+* Harness entry added
+* Bugfix concerning value change for multiple flights
+* Bugfix Restore Icon
+
 29.09.2020 AirTome R537
 * Bugfix concerning editing multiple waypoints
 * Bugfix PDF Export not working
