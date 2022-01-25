@@ -1,4 +1,13 @@
 # Changelog
+25.01.2022 Release 551
+- Default values harness and UTCCorrection not set
+- Bugfix 1.1.2022 is not week 53/2022 
+- Preventively update j4log to reload4j
+- Update manufacturer ID for DHV XC
+
+20.04.2021 AirTome R544
+* When importing more than one flight IGC-files were not found always
+
 17.02.2021 AirTome R543
 * Harness entry added
 * Bugfix concerning value change for multiple flights
