@@ -14,7 +14,7 @@ AirTome saves all data in one file with the extension `*.fb.zip`. This data cont
 AirTome use the directory `airtome.userdir` to save user settings. This directory is located in the airtome program directory. If AirTome does not have writing permission (for example in Linux), the directory is located in the user dierctory. If you use the OSX installer, the directory is loacted here: `Library/Preferences/airtome.userdir`.
 
 ## How can I use the height relief ? 
-Download the height tiles [here](http://srtm.csi.cgiar.org/SELECTION/inputCoord.asp) in "ARCINFO Ascii" format. Import the unzipped `*.ASC` files with "Import ARCINFO height data files ...". AirTome will convert the data and store the information in the directory `airtome.userdir\srtm`. After the conversion is complete, you can delete the `*.ASC` files. 
+Download the height tiles [here]( https://srtm.csi.cgiar.org/srtmdata/) in "Esri Ascii" format. Import the unzipped `*.ASC` files with "Import ARCINFO height data files ...". AirTome will convert the data and store the information in the directory `airtome.userdir\srtm`. After the conversion is complete, you can delete the `*.ASC` files. 
 
 ## How can I use the DHV database? 
 Download the latest version [here](http://www.dhv.de/typo/Gelaendedaten_Downlo.5921.0.html) in GPX format. Import the file in the Database Window with "Import waypoints from file ...". 
