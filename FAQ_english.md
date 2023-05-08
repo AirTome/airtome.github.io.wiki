@@ -17,7 +17,7 @@ AirTome use the directory `airtome.userdir` to save user settings. This director
 Download the height tiles [here]( https://srtm.csi.cgiar.org/srtmdata/) in "Esri Ascii" format. Import the unzipped `*.ASC` files with "Import ARCINFO height data files ...". AirTome will convert the data and store the information in the directory `airtome.userdir\srtm`. After the conversion is complete, you can delete the `*.ASC` files. 
 
 ## How can I use the DHV database? 
-Download the latest version [here](http://www.dhv.de/typo/Gelaendedaten_Downlo.5921.0.html) in GPX format. Import the file in the Database Window with "Import waypoints from file ...". 
+Download the latest version [here](https://www.dhv.de/piloteninfos/gelaende-luftraum-natur/fluggelaendeflugbetrieb/gelaendedaten/gelaendedaten-download/) in GPX format. Import the file in the Database Window with "Import waypoints from file ...". 
 
 ## How does airspace files work? 
 AirTome supports airspaces in OpenAir format. It is required that the extension is `*.openair.txt`. Import the airspace files with "Import OpenAir files ...". AirTome will copy the files to the directory `airtome.userdir`.  Latest airspace files can be downloaded [here](http://soaringweb.org/Airspace/).
