@@ -16,7 +16,7 @@ AirTome legt verschiedene Dateien im Ordner `airtome.userdir` an. Dieser Ordner 
 Damit Höhendaten in der Höhen-Ansicht angezeigt werden, müssen diese zunächst [hier](https://srtm.csi.cgiar.org/srtmdata/) heruntergeladen werden. Einfach die benötigten Kacheln markieren und im `Esri Ascii` Format herunterladen. Die entpackten Dateien mit der Endung `*.ASC` können dann unter dem Menüpunkt "Importiere ARCInfo Höhendaten ... " importiert werden. AirTome konvertiert diese Dateien und legt die Datene im Ordner `airtome.userdir\srtm` ab. Die Dateien `*.ASC` werden nach dem Import nicht mehr benötigt.
 
 ## Wie kann ich die DHV-Geländedatenbank einbinden? 
-Eine aktuelle Version der Geländedatenbank zum Download findet sich [hier](http://www.dhv.de/typo/Gelaendedaten_Downlo.5921.0.html). Als Format bitte GPX wählen. Die Datei muss anschließend entpackt werden und im Fenster Geländedatenbank unter "Wegpunkte aus Datei importieren ..." importiert werden. 
+Eine aktuelle Version der Geländedatenbank zum Download findet sich [hier](https://www.dhv.de/piloteninfos/gelaende-luftraum-natur/fluggelaendeflugbetrieb/gelaendedaten/gelaendedaten-download/). Als Format bitte GPX wählen. Die Datei muss anschließend entpackt werden und im Fenster Geländedatenbank unter "Wegpunkte aus Datei importieren ..." importiert werden. 
 
 ## Wie funktionieren Lufträume? 
 AirTome unterstützt Lufträume im OpenAir Format. Die Dateien können einen beliebigen Namen tragen, die Endung muss jedoch `*.openair.txt` lauten. Mit `Importiere OpenAir Luftraumdateien ...` werden die Daten in AirTome importiert und dabei in den Ordner `airtome.userdir` kopiert. Aktuelle Luftraum-Dateien stellt zum Beispiel der [Worldwide Soaring Turnpoint Exchange](http://soaringweb.org/Airspace/) zur Verfügung.
