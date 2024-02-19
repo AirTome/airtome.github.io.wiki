@@ -1,4 +1,13 @@
 # Changelog
+
+19.02.2024 Release 555
+- Fixed map tile server
+
+08.05.2023 Release 554
+- Plots are now averaged using moving average function
+- Bugfix: Removal of a bug that could cause the OLC upload to fail
+- Bugfix: harness info wasnt transfered during copy flight function
+
 25.01.2022 Release 551
 - Default values harness and UTCCorrection not set
 - Bugfix 1.1.2022 is not week 53/2022 
