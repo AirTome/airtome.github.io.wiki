@@ -1,5 +1,11 @@
 # Changelog
 
+18.11.2025 Release 559
+- Fixed map tile server
+
+14.05.2024 Release 556
+- AirTome crashed during start when invalid tileserver is configured
+
 19.02.2024 Release 555
 - Fixed map tile server
 
