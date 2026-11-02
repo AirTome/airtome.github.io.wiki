@@ -1,5 +1,35 @@
 # Changelog
 
+Release 560
+
+- Dark mode support
+- Photo view: Zoom with mouse wheel (20%–800%), drag to move, double-click to reset zoom, percentage display
+- DHV-XC upload migrated to new API
+- Migration to JDK 25
+- Adaptation to install4j V13.1
+- Universal DMG: Native support for Intel and Apple Silicon in a single file (without Rosetta)
+- Libraries updated: JXMapViewer2 2.8.1, JFreeChart 1.5.6, Batik 1.13 → 1.20
+- Look and feel updated to FlatLaf 3.7.2: Consistent, modern interface on Windows/Mac/Linux
+- Log: uncaught exceptions (including those on the UI thread) now include a stack trace
+- Increased contrast of map overlays
+- Umlauts now display correctly in all languages
+- IGC import: C-records with special characters, umlauts, or names longer than 32 characters were completely discarded
+- Date selection calendar: Weekday headers, month names, and date formats now follow the program language
+- Sorting in the flight log: if the destination file was already in use, MoveFile would abort; the flight would still receive a new flight number and thus point to another flight’s file
+- XContest upload: previously reported “Your flight has been submitted” even in the event of a gate error
+- OLC passwords: The key file is now moved along when the data directory is relocated
+- Airspace import: Entries whose polyline could not be constructed no longer remain in the list
+- Duplicating a flight omitted maxgforce (set only during IGC import): The copy permanently displayed 0.0 g; airspace data is now also copied
+- Fixed a bug in PDF export
+- The “Check Airspace Violation” feature now returns a result with a completion dialog
+- Standardized English labels
+- Updated the OLC settings dialog; password fields now display plain text when the button is clicked
+- Normal saving no longer blocks the UI thread, ensuring the progress dialog actually renders
+- Input is disabled while saving
+- CSV export: split fields with special content, all tags are now in a single column, comma instead of period for German, month before day for English
+- The “OLC Multipliers” menu had no effect
+
+
 18.11.2025 Release 559
 - Fixed map tile server
 
