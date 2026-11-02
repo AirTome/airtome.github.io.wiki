@@ -1,8 +1,8 @@
 # AirTome – a multiplatform flightbook  
-Copyright 2010-2025 by Lars Seifert  
+Copyright 2010-2026 by Lars Seifert  
 AirTomeMail(at)googlemail.com  
 https://airtome.github.io  
-Stand: Release 559 (18.11.2025)  
+Stand: Release 560 (14.10.2026)  
 
 ***
 
